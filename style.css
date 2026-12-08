@@ -10,7 +10,7 @@ img {
 }
 
 /* The main wrapper shrinks on small screens but stops growing at 960px */
-.container {
+.main {
   width: 90%;
   max-width: 960px;
   margin: 0 auto;
