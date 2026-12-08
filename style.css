@@ -1,5 +1,19 @@
+/* Include padding and borders in each element's width */
 * {
   box-sizing: border-box;
+}
+
+/* Images never grow wider than the box they sit in */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* The main wrapper shrinks on small screens but stops growing at 960px */
+.container {
+  width: 90%;
+  max-width: 960px;
+  margin: 0 auto;
 }
 
 body {
@@ -32,8 +46,6 @@ main {
   gap: 30px;
   height: auto;
   margin: 0 auto;
-  width: 90%;
-  max-width: 960px;
 }
 
 header {
@@ -68,7 +80,7 @@ footer a {
 }
 
 .pet-image {
-  height: auto;
+  height: 250px;
   max-width: 100%;
   object-fit: contain;
   filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.3));
@@ -81,8 +93,6 @@ footer a {
 .pet-image-container {
   float: none;
   padding: 18px;
-  max-width: 100%;
-  height: auto;
 }
 
 .dashboard {
@@ -98,8 +108,6 @@ footer a {
   border: 2px solid rgba(30, 40, 53, 0.35);
   border-radius: 16px;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
-  max-width: 100%;
-  height: auto;
 }
 
 .button-container {
@@ -133,3 +141,4 @@ footer a {
   border-radius: 8px;
   background-color: #fff3c4;
 }
+
